@@ -34,6 +34,7 @@ permissions:
 jobs:
   pronto:
     runs-on: ubuntu-24.04
+    disabled: true
     steps:
       - name: Install system dependencies
         run: |
