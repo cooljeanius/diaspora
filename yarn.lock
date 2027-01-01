@@ -1958,10 +1958,10 @@ markdown-it-sup@2.0.0:
   resolved "https://registry.yarnpkg.com/markdown-it-sup/-/markdown-it-sup-2.0.0.tgz#683b9390929f3024fcd5291799c466ce3d367f44"
   integrity sha512-5VgmdKlkBd8sgXuoDoxMpiU+BiEt3I49GItBzzw7Mxq9CxvnhE/k09HFli09zgfFDRixDQDfDxi0mgBCXtaTvA==
 
-markdown-it@15.2.2:
-  version "15.2.2"
-  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.2.2.tgz#4a7a4a27d5ed9df9b2fa1cf7cdd34f3206b545e3"
-  integrity sha512-pGN/uzpFJntXypDJ9SCeQaeDqppePXLyoXEjLWG1d0M5HEkMWCXyAG41SDoWZN80alIzb7HnbURo4ixRWiV32A==
+markdown-it@15.3.0:
+  version "15.3.0"
+  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.3.0.tgz#611af650bc1c4bdae5aba8ea7698721922bb12a2"
+  integrity sha512-phuQb7yf3trNLSuYOVjh21ELavvwouTD9jFqxvgY4VzYdWbcv0v2icOe4ewmcmTvl4phVxDFJorfIZBa7mMjlQ==
   dependencies:
     argparse "^3.0.4"
     entities "^8.1.0"
